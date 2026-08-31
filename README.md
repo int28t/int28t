@@ -1,10 +1,10 @@
-<!-- <p align="center">
+<p align="center">
   <a href="./CV.pdf">
-    <img src="https://img.shields.io/badge/Download_CV-PDF-FF6B6B?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"/>
+    <img 
+      src="https://img.shields.io/badge/Download_CV-PDF-FF6B6B?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"
+    />
   </a>
-</p> -->
-
-<!-- ![](https://github-readme-stats.shion.dev/api?username=int28t&theme=github_dark&hide_border=true&include_all_commits=false&count_private=false)<br/> -->
+</p>
 
 <!-- <div align="center">
 
@@ -23,22 +23,13 @@
 
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 ![C/C++](https://img.shields.io/badge/C%2FC%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-111827?style=for-the-badge&logo=linux&logoColor=white)
-![macOS](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white)
-![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white)
 </div>
 
 <p align="center">
-  <img src="./assets/newhorizons.png" style="width: 50%; height: auto;" />
+  <img src="./assets/newhorizons.png" style="width: 35%; height: auto;" />
 </p>
 
-<p align="center">
-  <a href="./CV.pdf">
-    <img 
-      src="https://img.shields.io/badge/Download_CV-PDF-FF6B6B?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"
-    />
-  </a>
-</p>
+
