@@ -28,8 +28,8 @@
 ![Linux](https://img.shields.io/badge/Linux-111827?style=for-the-badge&logo=linux&logoColor=white)
 </div>
 
-<p align="center">
+<!--<p align="center">
   <img src="./assets/newhorizons.png" style="width: 35%; height: auto;" />
-</p>
+</p>-->
 
 
